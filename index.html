@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Proyecto S3 - Next Digital">
+    <title>Proyecto S3 | Next Digital</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #0b1120;
+            color: #f8fafc;
+            min-height: 100vh;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #ff9900;
+        }
+
+        .nav-tag {
+            color: #94a3b8;
+            font-size: 0.9rem;
+        }
+
+        /* Main section */
+        main {
+            min-height: 80vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 60px 20px;
+        }
+
+        .hero {
+            text-align: center;
+            max-width: 800px;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 18px;
+            border: 1px solid rgba(255,153,0,0.4);
+            border-radius: 30px;
+            color: #ff9900;
+            background: rgba(255,153,0,0.08);
+            font-size: 0.85rem;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 7vw, 5rem);
+            line-height: 1.1;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+        }
+
+        h1 span {
+            background: linear-gradient(90deg, #ff9900, #ffd166);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 1.15rem;
+            line-height: 1.8;
+            margin-bottom: 40px;
+        }
+
+        /* Project card */
+        .project-card {
+            background: linear-gradient(
+                145deg,
+                rgba(30,41,59,0.9),
+                rgba(15,23,42,0.9)
+            );
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 18px;
+            padding: 30px;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: left;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .project-card h2 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+        }
+
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tech {
+            padding: 9px 15px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 8px;
+            color: #cbd5e1;
+            font-size: 0.85rem;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+
+        .tech.highlight {
+            color: #ff9900;
+            border-color: rgba(255,153,0,0.3);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                padding: 20px 6%;
+            }
+
+            .project-card {
+                padding: 22px;
+            }
+
+            h1 {
+                letter-spacing: -1px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">NEXT<span>DIGITAL</span></div>
+        <div class="nav-tag">Cloud Computing Project</div>
+    </nav>
+
+    <main>
+        <section class="hero">
+
+            <div class="badge">
+                ☁ AWS · Amazon Web Services
+            </div>
+
+            <h1>
+                Proyecto <span>S3</span>
+            </h1>
+
+            <p class="subtitle">
+                Bienvenido a mi proyecto de almacenamiento y
+                alojamiento web estático utilizando Amazon S3.
+                Explorando las posibilidades de la infraestructura cloud.
+            </p>
+
+            <div class="project-card">
+                <h2>Desarrollado por</h2>
+
+                <h3 style="font-size: 1.4rem; margin-bottom: 20px;">
+                    Eduard Hovhannisyan Dzvakeryan
+                </h3>
+
+                <h2>Tecnologías utilizadas</h2>
+
+                <div class="tech-list">
+                    <span class="tech highlight">Amazon S3</span>
+                    <span class="tech">HTML5</span>
+                    <span class="tech">CSS3</span>
+                    <span class="tech">AWS Cloud</span>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Eduard Hovhannisyan Dzvakeryan · Proyecto S3 · Next Digital
+    </footer>
+
+</body>
+</html>
